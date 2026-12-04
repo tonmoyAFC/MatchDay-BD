@@ -2,8 +2,6 @@
 
 A Premier League fixture and broadcaster finder for Bangladesh. It shows upcoming kickoffs in Bangladesh time and lets you filter by club.
 
-[Open the public demo](https://matchday-bd.thankfulglade8.chatgpt.site)
-
 ## What the site does
 
 - Fetches the Premier League fixture feed from [OpenFootball](https://github.com/openfootball/football.json) and shows scheduled matches in the next 14 days.
